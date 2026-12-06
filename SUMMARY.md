@@ -1,17 +1,27 @@
 # Table of contents
 
-* [About](README.md)
+* [Overview](README.md)
 
-## Proposal
+## The argument <a href="#argument" id="argument"></a>
 
-* [Open source contributors](proposal/open-source-contributors/README.md)
-  * [Current funding landscape](proposal/open-source-contributors/current-funding-landscape.md)
-  * [Tech company comparison](proposal/open-source-contributors/tech-company-comparison.md)
-  * [Open source contributor funding](proposal/open-source-contributors/open-source-contributor-funding.md)
+* [The problem with idea funding](argument/problem-with-idea-funding/README.md)
+  * [Problems for contributors](argument/problem-with-idea-funding/problems-for-contributors.md)
+  * [Problems for voters](argument/problem-with-idea-funding/problems-for-voters.md)
+  * [Problems for networks](argument/problem-with-idea-funding/problems-for-networks.md)
+* [How contributor funding works](argument/how-contributor-funding-works/README.md)
+  * [Benefits for contributors](argument/how-contributor-funding-works/benefits-for-contributors.md)
+  * [Benefits for voters](argument/how-contributor-funding-works/benefits-for-voters.md)
+  * [Benefits for networks](argument/how-contributor-funding-works/benefits-for-networks.md)
+* [Lessons from tech companies](argument/lessons-from-tech-companies/README.md)
+  * [Why people leave tech companies](argument/lessons-from-tech-companies/why-people-leave-tech-companies.md)
+* [What the funding comparisons show](argument/what-the-funding-comparisons-show.md)
+* [Risks and open questions](argument/risks-and-open-questions.md)
 
-## Identity
+## Looking ahead
 
-* [Contributor identity use cases](identity/contributor-identity-use-cases.md)
+* [Wider opportunities](looking-ahead/wider-opportunities.md)
+* [Contributor identity use cases](looking-ahead/contributor-identity-use-cases.md)
+* [Testing contributor funding](looking-ahead/testing-contributor-funding.md)
 
 ## 🙋 Contributors
 
