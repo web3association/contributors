@@ -13,10 +13,6 @@
 
 * [Contributor identity use cases](identity/contributor-identity-use-cases.md)
 
-## 🔗 Links
-
-* [Contributor Funding](https://funding.contributors.org)
-
 ## 🙋 Contributors
 
 * [Web3 Association](https://web3association.io)
