@@ -31,7 +31,7 @@ Contributor funding takes a different approach. Voters choose contributors, base
 * [**Lessons from tech companies**](argument/lessons-from-tech-companies/)**.** What large tech companies show about paying people for their time, and why people leave them.
 * [**What the funding comparisons show**](argument/what-the-funding-comparisons-show.md)**.** How the approaches contributor funding uses score against the alternatives.
 * [**Risks and open questions**](argument/risks-and-open-questions.md)**.** Where contributor funding could go wrong, and how those risks could be reduced.
-* **Looking ahead.** [Wider opportunities](looking-ahead/wider-opportunities.md), [identity use cases](looking-ahead/contributor-identity-use-cases.md) and [how to test contributor funding](/broken/pages/4Jiuy1Hy6MqryvV25qK5) in practice.
+* **Looking ahead.** [Wider opportunities](looking-ahead/wider-opportunities.md) and [identity use cases](looking-ahead/contributor-identity-use-cases.md).
 
 
 
@@ -39,5 +39,3 @@ Contributor funding takes a different approach. Voters choose contributors, base
 
 * [Funding](https://app.gitbook.com/o/jOQu4b6VLDxaQsg2rVwG/s/8L61e8ulVlk90t5mlQk1/) compares funding approaches for Web3 networks in detail.
 * [Treasuries](https://app.gitbook.com/o/jOQu4b6VLDxaQsg2rVwG/s/qIN4B3DGHPqKOl7e6VuV/) explains how Web3 treasuries work and how they could be run.
-* [Contributor Funding](https://app.gitbook.com/o/jOQu4b6VLDxaQsg2rVwG/s/MknWvDkc5shALcb0cpEH/) sets out a process for a first contributor funding experiment.
-* [Experiment Example](https://app.gitbook.com/o/jOQu4b6VLDxaQsg2rVwG/s/ZE8rIZvI1VylVcwzSPzR/) shows what such an experiment could look like.
