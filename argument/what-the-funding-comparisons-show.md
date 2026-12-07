@@ -34,4 +34,4 @@ description: >-
 
 ## What the scores don't show
 
-The scores are judgements against stated factors, not measured results. They show how the approaches compare in principle. Only running contributor funding in practice can show how well it works, which is why [testing contributor funding](../looking-ahead/testing-contributor-funding.md) matters.
+The scores are judgements against stated factors, not measured results. They show how the approaches compare in principle. Only running contributor funding in practice can show how well it works, which is why [testing contributor funding](/broken/pages/4Jiuy1Hy6MqryvV25qK5) matters.

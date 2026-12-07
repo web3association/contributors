@@ -31,7 +31,7 @@ Contributor funding takes a different approach. Voters choose contributors, base
 * [**Lessons from tech companies**](argument/lessons-from-tech-companies/)**.** What large tech companies show about paying people for their time, and why people leave them.
 * [**What the funding comparisons show**](argument/what-the-funding-comparisons-show.md)**.** How the approaches contributor funding uses score against the alternatives.
 * [**Risks and open questions**](argument/risks-and-open-questions.md)**.** Where contributor funding could go wrong, and how those risks could be reduced.
-* **Looking ahead.** [Wider opportunities](looking-ahead/wider-opportunities.md), [identity use cases](looking-ahead/contributor-identity-use-cases.md) and [how to test contributor funding](looking-ahead/testing-contributor-funding.md) in practice.
+* **Looking ahead.** [Wider opportunities](looking-ahead/wider-opportunities.md), [identity use cases](looking-ahead/contributor-identity-use-cases.md) and [how to test contributor funding](/broken/pages/4Jiuy1Hy6MqryvV25qK5) in practice.
 
 
 

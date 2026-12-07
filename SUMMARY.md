@@ -21,7 +21,6 @@
 
 * [Wider opportunities](looking-ahead/wider-opportunities.md)
 * [Contributor identity use cases](looking-ahead/contributor-identity-use-cases.md)
-* [Testing contributor funding](looking-ahead/testing-contributor-funding.md)
 
 ## 🙋 Contributors
 
