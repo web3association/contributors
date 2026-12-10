@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Contributors
+  structure:
+    - type: space
+      key: space-1
+      title: Contributors
+      path: contributors
+      default: true
+      content:
+        directory: ./contributors

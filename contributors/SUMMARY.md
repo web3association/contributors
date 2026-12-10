@@ -22,6 +22,13 @@
 * [Wider opportunities](looking-ahead/wider-opportunities.md)
 * [Contributor identity use cases](looking-ahead/contributor-identity-use-cases.md)
 
+## Related resources
+
+* [Treasuries](https://docs.web3treasuries.org/)
+* [Income](https://income.web3treasuries.org/)
+* [Funding](https://funding.web3treasuries.org/)
+* [Governance](https://governance.web3treasuries.org/)
+
 ## 🙋 Contributors
 
 * [Web3 Association](https://web3association.io)
