@@ -1,12 +1,6 @@
----
-description: >-
-  Why Web3 networks could pay open source contributors for their time, instead
-  of funding one idea proposal at a time.
----
-
 # Overview
 
-<figure><img src=".gitbook/assets/contributors-header (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/contributors-header.png" alt=""><figcaption></figcaption></figure>
 
 Most Web3 networks fund work through idea proposals. Contributors write up an idea, a plan and a budget, and voters decide whether to fund it. Every new piece of work needs a new proposal and a new vote.
 
@@ -19,7 +13,7 @@ Contributor funding takes a different approach. Voters choose contributors, base
 * **Idea funding is costly for everyone involved.** Contributors spend time writing and budgeting proposals and risk being underpaid. Voters have to judge many complex ideas they may not understand. Networks lose good ideas, leave funds idle and miss innovation.
 * **Paying contributors for their time removes most of that cost.** Contributors get a simple way in, stable income and the freedom to move to the most useful work. Voters compare people rather than ideas, which is quicker and gets easier over time. Funds are only paid out for recent, logged work.
 * **Tech companies show how it works at scale.** Large tech companies pay people for their time and let them move between teams, which keeps collaboration easy and lets work change quickly.
-* **The funding comparisons point the same way.** Paying contributors for their time scores 28 out of 30, the highest of the incentive approaches compared in [Funding](https://app.gitbook.com/o/jOQu4b6VLDxaQsg2rVwG/s/8L61e8ulVlk90t5mlQk1/).
+* **The funding comparisons point the same way.** Paying contributors for their time scores 28 out of 30, the highest of the incentive approaches compared in [Funding](https://funding.web3treasuries.org/).
 * **The risks are real but can be reduced.** Pay for time is only loosely tied to impact, and claims about skills and work need checking. Monthly contribution logs, fixed terms and the chance to replace poor performers at each selection help limit these risks.
 
 
@@ -37,5 +31,5 @@ Contributor funding takes a different approach. Voters choose contributors, base
 
 ## Related resources
 
-* [Funding](https://app.gitbook.com/o/jOQu4b6VLDxaQsg2rVwG/s/8L61e8ulVlk90t5mlQk1/) compares funding approaches for Web3 networks in detail.
-* [Treasuries](https://app.gitbook.com/o/jOQu4b6VLDxaQsg2rVwG/s/qIN4B3DGHPqKOl7e6VuV/) explains how Web3 treasuries work and how they could be run.
+* [Funding](https://funding.web3treasuries.org/) compares funding approaches for Web3 networks in detail.
+* [Treasuries](https://docs.web3treasuries.org/) explains how Web3 treasuries work and how they could be run.

@@ -1,0 +1,102 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Contributors",
+  "colors": {
+    "primary": "#24659A",
+    "light": "#3981BA",
+    "dark": "#194F7C"
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Contributors",
+        "pages": [
+          "about"
+        ]
+      },
+      {
+        "group": "The argument",
+        "pages": [
+          {
+            "group": "The problem with idea funding",
+            "root": "argument/problem-with-idea-funding",
+            "pages": [
+              "argument/problem-with-idea-funding/problems-for-contributors",
+              "argument/problem-with-idea-funding/problems-for-voters",
+              "argument/problem-with-idea-funding/problems-for-networks"
+            ]
+          },
+          {
+            "group": "How contributor funding works",
+            "root": "argument/how-contributor-funding-works",
+            "pages": [
+              "argument/how-contributor-funding-works/benefits-for-contributors",
+              "argument/how-contributor-funding-works/benefits-for-voters",
+              "argument/how-contributor-funding-works/benefits-for-networks"
+            ]
+          },
+          {
+            "group": "Lessons from tech companies",
+            "root": "argument/lessons-from-tech-companies",
+            "pages": [
+              "argument/lessons-from-tech-companies/why-people-leave-tech-companies"
+            ]
+          },
+          "argument/what-the-funding-comparisons-show",
+          "argument/risks-and-open-questions"
+        ]
+      },
+      {
+        "group": "Looking ahead",
+        "pages": [
+          "looking-ahead/wider-opportunities",
+          "looking-ahead/contributor-identity-use-cases"
+        ]
+      },
+      {
+        "group": "Related resources",
+        "pages": [
+          "related-resources/treasuries",
+          "related-resources/income",
+          "related-resources/funding",
+          "related-resources/governance"
+        ]
+      }
+    ]
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Web3 Association",
+        "href": "https://web3association.io"
+      }
+    ]
+  },
+  "redirects": [
+    {
+      "source": "/proposal/open-source-contributors",
+      "destination": "/about"
+    },
+    {
+      "source": "/proposal/open-source-contributors/current-funding-landscape",
+      "destination": "/argument/problem-with-idea-funding"
+    },
+    {
+      "source": "/proposal/open-source-contributors/tech-company-comparison",
+      "destination": "/argument/lessons-from-tech-companies"
+    },
+    {
+      "source": "/proposal/open-source-contributors/open-source-contributor-funding",
+      "destination": "/argument/how-contributor-funding-works"
+    },
+    {
+      "source": "/identity/contributor-identity-use-cases",
+      "destination": "/looking-ahead/contributor-identity-use-cases"
+    }
+  ],
+  "favicon": {
+    "light": "/images/favicon.png",
+    "dark": "/images/favicon.png"
+  }
+}
