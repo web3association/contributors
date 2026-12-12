@@ -2,10 +2,14 @@
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
   "name": "Contributors",
+  "favicon": "/favicon.png",
   "colors": {
     "primary": "#24659A",
     "light": "#3981BA",
     "dark": "#194F7C"
+  },
+  "appearance": {
+    "default": "dark"
   },
   "navigation": {
     "groups": [
@@ -94,9 +98,5 @@
       "source": "/identity/contributor-identity-use-cases",
       "destination": "/looking-ahead/contributor-identity-use-cases"
     }
-  ],
-  "favicon": {
-    "light": "/images/favicon.png",
-    "dark": "/images/favicon.png"
-  }
+  ]
 }
