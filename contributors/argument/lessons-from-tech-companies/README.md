@@ -10,7 +10,7 @@ description: >-
 
 Large tech companies have been among the most sought-after places to work for decades, thanks to ambitious missions, good pay and strong benefits. They haven't got everything right, but they show what works when many skilled people pursue shared goals. The comparison here is between how these companies pay and organise their staff and how Web3 networks fund ideas.
 
-
+<br>
 
 ## What they share with Web3 networks
 
@@ -20,7 +20,7 @@ Large tech companies have been among the most sought-after places to work for de
 * **Long, complex work.** Whether in AI, blockchain or virtual reality, creating impactful products often takes years.
 * **Shared problems.** At scale, many teams face the same problems and benefit from shared solutions. React and GraphQL were adopted widely inside Meta, then open sourced and used across the software industry.
 
-
+<br>
 
 ## How they organise work
 
@@ -31,7 +31,7 @@ Large tech companies have been among the most sought-after places to work for de
 * **Quickly changing ideas.** Teams often plan their own roadmaps, so they can try new ideas as opportunities arise without seeking approval from the rest of the company.
 * **Pausing ideas.** Teams can stop work on an idea as soon as it is clearly not working, with no change to their pay.
 
-
+<br>
 
 ## How they compare with idea funding
 
@@ -45,7 +45,7 @@ Large tech companies have been among the most sought-after places to work for de
 
 Project tokens make moving between work even harder, as the contributors behind a token become responsible for maintaining and growing the idea and community it serves. Ideas change constantly, while good contributors change much less. That is why companies focus on finding and keeping talented people who can work on one idea or many. [Why people leave tech companies](why-people-leave-tech-companies.md) covers where companies fall short.
 
-
+<br>
 
 ## Questions for any Web3 funding process
 

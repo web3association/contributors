@@ -12,7 +12,7 @@ Many Web3 networks have a treasury that funds work to help the network grow. Fou
 
 Idea funding usually pays for new protocols, software libraries and applications, and for initiatives that maintain and grow the network. Some networks also fund network and infrastructure work alongside the founding entities, and some fund global or local public goods that do less to grow the network itself.
 
-
+<br>
 
 ## How idea funding works
 
@@ -23,7 +23,7 @@ Idea funding usually pays for new protocols, software libraries and applications
 * **Process.** In an open process anyone can submit a proposal, sometimes into separate categories for different kinds of idea or sizes of funding. With requests for proposals, a founding entity turns a priority into a request and funds the community proposals that answer it.
 * **Incentives.** Most proposals are budgeted: proposers set out what they will do and how long it will take, which gives a total budget. Some networks fund projects more broadly, supporting a project's overall purpose without committing it to specific outcomes.
 
-
+<br>
 
 ## The problems it causes
 

@@ -10,7 +10,7 @@ description: >-
 
 Contributor funding creates many uses for self-sovereign identity. Because contributors have a direct reason to use these credentials, they offer a bottom-up way to speed up adoption.
 
-
+<br>
 
 ## Selection and reputation
 
@@ -20,14 +20,14 @@ Contributor funding creates many uses for self-sovereign identity. Because contr
 * **Skills and education credentials.** Credentials showing skills and education strengthen a contributor's reputation and chances of being chosen.
 * **Participation credentials.** Credentials proving attendance at meetings, discussions and activities help contributors show their involvement and build their reputation.
 
-
+<br>
 
 ## Reviews and feedback
 
 * **Peer reviews.** Contributors sign reviews of fellow contributors during or after a term, covering performance, impact or working together, including any mentoring and support.
 * **Community reviews.** Community members review contributors and give feedback on their performance, impact, support or mentoring, or simply thank them.
 
-
+<br>
 
 ## Working together
 
@@ -37,7 +37,7 @@ Contributor funding creates many uses for self-sovereign identity. Because contr
 * **Time allocation.** Contributors indicate where they would prefer to spend their time, or vote on it, for example when several want to work on the same promising idea.
 * **Access to work.** Credentials control who can write to repositories, so contributors can change documentation, research, designs or code.
 
-
+<br>
 
 ## Ideas and priorities
 

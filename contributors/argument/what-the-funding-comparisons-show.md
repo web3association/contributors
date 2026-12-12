@@ -8,7 +8,7 @@ description: >-
 
 [Funding](https://funding.web3treasuries.org/) compares the main ways a Web3 network could fund work, scoring each approach against a set of factors. In each comparison below, the approach that contributor funding uses scores highest.
 
-
+<br>
 
 ## Scores
 
@@ -20,7 +20,7 @@ description: >-
 | [Contribution verification approaches](https://funding.web3treasuries.org/approaches/contribution-verification-approaches) | [Individual time contribution logs](https://funding.web3treasuries.org/approaches/contribution-verification-approaches/individual-time-based-contribution-logs) | 30.4 out of 36 | Project time contribution logs, 19.8         |
 | [Token and network funding](https://funding.web3treasuries.org/approaches/token-funding-vs-network-funding)                | [Network funding](https://funding.web3treasuries.org/approaches/token-funding-vs-network-funding/network-funding)                                               | 32 out of 35   | Token funding, 13                            |
 
-
+<br>
 
 ## What the scores show
 
@@ -30,7 +30,7 @@ description: >-
 * **Monthly logs make time-based pay workable.** Each contributor logging their own work every month scores far higher than logs kept by teams or by milestone.
 * **Paying from the treasury beats project tokens.** Paying contributors directly from the network's treasury scores much higher than funding work through a project's own token.
 
-
+<br>
 
 ## What the scores don't show
 
