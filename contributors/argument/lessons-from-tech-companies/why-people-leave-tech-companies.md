@@ -8,7 +8,7 @@ description: >-
 
 The common reasons people leave large companies show where a Web3 funding process could do better. Contributor funding could reduce most of them.
 
-
+<br>
 
 ## Common reasons
 
@@ -22,7 +22,7 @@ The common reasons people leave large companies show where a Web3 funding proces
 * **Relocation.** Wanting to live and work somewhere else.
 * **Changing interests.** Wanting to try something new or more challenging.
 
-
+<br>
 
 ## How contributor funding helps
 

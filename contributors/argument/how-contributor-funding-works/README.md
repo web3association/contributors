@@ -10,7 +10,7 @@ description: >-
 
 Contributor funding pays chosen contributors for their time to work on open source initiatives. Instead of approving ideas one at a time, voters choose the people, and those people decide which work will create the most impact.
 
-
+<br>
 
 ## How it works
 
@@ -21,13 +21,13 @@ Contributor funding pays chosen contributors for their time to work on open sour
 * **Choosing the work.** Contributors decide which ideas to work on, and can change at any time. Ideas and priorities are suggested and discussed in their own processes, where the whole community can give feedback.
 * **Being chosen again.** At the end of a term, contributors can apply again, and their logs and impact give voters a track record to judge.
 
-
+<br>
 
 ## Where to start
 
 Founding entities usually handle core network and infrastructure work. A good starting point is for open source contributors to build on top of that work, developing protocols and software libraries. They could improve the developer experience, make more protocols available to integrate and add smart contract utility libraries, for example. Networks could also invite contributors to help with network and infrastructure work, or with applications.
 
-
+<br>
 
 ## Where it could lead
 
@@ -35,7 +35,7 @@ Founding entities usually handle core network and infrastructure work. A good st
 
 As the process matures, contributors' responsibilities could grow to cover network and infrastructure work, application development and wider network initiatives. If it proves effective, contributor funding could become one of the main ways Web3 networks fund work.
 
-
+<br>
 
 ## What it changes
 

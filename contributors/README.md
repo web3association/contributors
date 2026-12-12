@@ -6,7 +6,7 @@ Most Web3 networks fund work through idea proposals. Contributors write up an id
 
 Contributor funding takes a different approach. Voters choose contributors, based on their background, contribution history and expected pay. Chosen contributors are paid for their time over a set term, and decide for themselves which open source work will create the most impact. Each month they log the work they did, which makes them eligible for the next payment.
 
-
+<br>
 
 ## The argument in brief
 
@@ -16,7 +16,7 @@ Contributor funding takes a different approach. Voters choose contributors, base
 * **The funding comparisons point the same way.** Paying contributors for their time scores 28 out of 30, the highest of the incentive approaches compared in [Funding](https://funding.web3treasuries.org/).
 * **The risks are real but can be reduced.** Pay for time is only loosely tied to impact, and claims about skills and work need checking. Monthly contribution logs, fixed terms and the chance to replace poor performers at each selection help limit these risks.
 
-
+<br>
 
 ## How the argument is set out
 
@@ -27,7 +27,7 @@ Contributor funding takes a different approach. Voters choose contributors, base
 * [**Risks and open questions**](argument/risks-and-open-questions.md)**.** Where contributor funding could go wrong, and how those risks could be reduced.
 * **Looking ahead.** [Wider opportunities](looking-ahead/wider-opportunities.md) and [identity use cases](looking-ahead/contributor-identity-use-cases.md).
 
-
+<br>
 
 ## Related resources
 
