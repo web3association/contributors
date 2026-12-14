@@ -29,7 +29,7 @@ Contributor funding takes a different approach. Voters choose contributors, base
 
 <br>
 
-## Related resources
+## Related topics
 
 * [Funding](https://funding.web3treasuries.org/) compares funding approaches for Web3 networks in detail.
 * [Treasuries](https://docs.web3treasuries.org/) explains how Web3 treasuries work and how they could be run.
