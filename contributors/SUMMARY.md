@@ -22,7 +22,7 @@
 * [Wider opportunities](looking-ahead/wider-opportunities.md)
 * [Contributor identity use cases](looking-ahead/contributor-identity-use-cases.md)
 
-## Related resources
+## Related topics
 
 * [Treasuries](https://docs.web3treasuries.org/)
 * [Income](https://income.web3treasuries.org/)

@@ -59,12 +59,12 @@
         ]
       },
       {
-        "group": "Related resources",
+        "group": "Related topics",
         "pages": [
-          "related-resources/treasuries",
-          "related-resources/income",
-          "related-resources/funding",
-          "related-resources/governance"
+          "related-topics/treasuries",
+          "related-topics/income",
+          "related-topics/funding",
+          "related-topics/governance"
         ]
       }
     ]
@@ -97,6 +97,22 @@
     {
       "source": "/identity/contributor-identity-use-cases",
       "destination": "/looking-ahead/contributor-identity-use-cases"
+    },
+    {
+      "source": "/related-resources/funding",
+      "destination": "/related-topics/funding"
+    },
+    {
+      "source": "/related-resources/governance",
+      "destination": "/related-topics/governance"
+    },
+    {
+      "source": "/related-resources/income",
+      "destination": "/related-topics/income"
+    },
+    {
+      "source": "/related-resources/treasuries",
+      "destination": "/related-topics/treasuries"
     }
   ]
 }
