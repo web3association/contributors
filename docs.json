@@ -13,7 +13,7 @@
   },
   "navigation": {
     "pages": [
-      "about",
+      "overview",
       {
         "group": "The argument",
         "pages": [
@@ -75,7 +75,7 @@
   "redirects": [
     {
       "source": "/proposal/open-source-contributors",
-      "destination": "/about"
+      "destination": "/overview"
     },
     {
       "source": "/proposal/open-source-contributors/current-funding-landscape",
