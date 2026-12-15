@@ -12,13 +12,8 @@
     "default": "dark"
   },
   "navigation": {
-    "groups": [
-      {
-        "group": "Contributors",
-        "pages": [
-          "about"
-        ]
-      },
+    "pages": [
+      "about",
       {
         "group": "The argument",
         "pages": [
